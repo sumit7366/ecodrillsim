@@ -37,7 +37,7 @@ An intelligent drilling optimization platform that uses machine learning to redu
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone <https://github.com/sumit7366/ecodrillsim.git>
 cd ecodrillsim
 
 # Build and start the application
